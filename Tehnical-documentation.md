@@ -1,16 +1,17 @@
 # Method aproach
-In order to start we firstly decide wihich programming project methodology to use throught the projcet. There are meny diffrent aproaches to chose, namely we can group in two categoryes. The first being classic focusing heavily on docentation and predefined steps the other being agile focusing more fast development and the involvment od teams. We can further difrentiatee thise categries into subcategories. Each methodologies has it's advantages and disantvantages which the project manager has to weigh out and make the right choice for the given project.
+In order to start we firstly decide which programming project methodology to use through the project. There are many different approaches to choose, namely we can group in two categories. The first being classic focusing heavily on documentation and predefined steps the other being agile focusing more fast development and the involvement of teams. We can further differentiate these categories into subcategories. Each methodology has its advantages and disentangles the project manager has to weigh out and make the right choice for the given project.
 
-As of writing this documentation this project will use the waterfall subacegory of classic category with some modifications. In the waterfall methodology a great ammount of time and effort is placed on creating a robust documentation which the dev-team regullary reffers to. We are documenting in detail the following phases:
+As of writing this documentation this project will use the waterfall subcategory of classic category with some modifications. In the waterfall methodology a great amount of time and effort is placed on creating a robust documentation which the dev-team regularly refers to. We are documenting in detail the following phases:
+
+Requirements & Analysis - meeting with the client and dissecting their requirements
 * Requirements & Analysis - meeting with the client and disecting their reqierements
-* Design - creating funcitonalies based on the clients requirements
+* Design - creating functionalities based on the clients' requirements
 * Construction(implementation) - implementing the designet functionalities
-* Testing - verifing functionalities
-* Deployment & maintenance - making changes iline with the client's feedback
+* Testing - verifying functionalities
+* Deployment & maintenance - making changes in line with the client's feedback
 
 
-Throught the project some phases are combined for instance during the construction phase testing cases are developed in order to achive a robous system.
-All methodologies have inherit advantages and disantvantages, picking the optimal methodoogye depends on the given project. As our project consists of meny functionalies and will be updated regularry a sturdy methodology as the waterfall method is prefered. 
+Through the project some phases are combined for instance during the construction phase testing cases are developed in order to archive a robust system. All methodologies have inherited advantages and disadvantages, picking the optimal methodology depends on the given project. As our project consists of many functionalities and will be updated regularly a sturdy methodology as the waterfall method is preferred.
 
 The definition of mentioned methodologies was discovered from: [Saryacheva 2019](https://softwarehut.com/blog/it-project-management/waterfall-101) Autor: Yana Sarycheva, and for the waterfall method we referenced the website **teamwork** - [Which project management methodologies should you use?](https://www.teamwork.com/project-management-guide/project-management-methodologies/).
 
