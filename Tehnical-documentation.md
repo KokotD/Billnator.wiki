@@ -9,7 +9,7 @@ As of writing this documentation this project will use the waterfall subacegory 
 Throught the project some phases are combined for instance during the construction phase testing cases are developed in order to achive a robous system.
 All methodologies have inherit advantages and disantvantages, picking the optimal methodoogye depends on the given project. As our project consists of meny functionalies and will be updated regularry a sturdy methodology as the waterfall method is prefered. 
 
-The definition of mentioned methodologies was discovered from: [Saryacheva 2019](https://softwarehut.com/blog/it-project-management/waterfall-101) Autor: Yana Sarycheva, and for the waterfall method we referenced the website [.teamwork - Which project management methodologies should you use?](https://www.teamwork.com/project-management-guide/project-management-methodologies/).
+The definition of mentioned methodologies was discovered from: [Saryacheva 2019](https://softwarehut.com/blog/it-project-management/waterfall-101) Autor: Yana Sarycheva, and for the waterfall method we referenced the website **teamwork** - [Which project management methodologies should you use?](https://www.teamwork.com/project-management-guide/project-management-methodologies/).
 
 
 d
