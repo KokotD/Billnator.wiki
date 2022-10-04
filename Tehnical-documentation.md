@@ -20,4 +20,6 @@ Main phases of the waterfall method
 ![waterfallPhases](https://user-images.githubusercontent.com/100567643/193799737-a04954c2-3156-4168-becb-6cdcb3d22438.jpg)
 
 
-d
+#Terminski plan projekta
+## Pojedine faze projekta
+## Gantogram
