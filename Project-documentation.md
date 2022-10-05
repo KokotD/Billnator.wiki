@@ -15,11 +15,23 @@ Through the project some phases are combined for instance during the constructio
 
 The definition of mentioned methodologies was discovered from: [Saryacheva 2019](https://softwarehut.com/blog/it-project-management/waterfall-101) Autor: Yana Sarycheva, and for the waterfall method we referenced the website **teamwork** - [Which project management methodologies should you use?](https://www.teamwork.com/project-management-guide/project-management-methodologies/).
 
-***
 Main phases of the waterfall method
 ![waterfallPhases](https://user-images.githubusercontent.com/100567643/193799737-a04954c2-3156-4168-becb-6cdcb3d22438.jpg)
 
+# Project execution
 
-#Terminski plan projekta
-## Pojedine faze projekta
+## Project phases
+
 ## Gantogram
+
+## Hours spent
+
+## Costs
+
+### Calculation
+
+### Fixed 
+
+### Variables
+
+## Bill offer
